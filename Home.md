@@ -14,9 +14,19 @@ in-game interaction the player does. Note visual changes and sounds that would b
 played.
 
 5. Gameplay
-Describe the mechanics or rules of the game. For example, what is the result of a
-player move, what is a legal move, and so on. Think about what events occur
-during game play, and what would be needed (such as rules, images or sounds).
+Gameplay:
+Setup:
+The ships will be laid on a 12 * 12 grid horizontally or vertically
+The ships must be entirely on the board
+The ships can’t overlap.
+
+play:
+Each player takes turns to select a square on the opponent’s grid that hasn’t been selected.
+If the square is occupied by part of a ship it counts as a hit.
+Otherwise it’s a miss.
+If every section of a ship is hit the ship is sunk
+If all of a players ship are sunk they lose.
+
 
 6. Assets:
 List what assets are needed. This includes images and sounds. There is no need
