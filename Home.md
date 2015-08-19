@@ -15,22 +15,19 @@ Image loaded, can't figure out how to link to it, for jordan
 
 **User Interface**
 
-Start Screen
-
+Start Screen - 
 Splash image and a click to continue prompt
 
 
 
 **Gameplay:**
 
-Setup:
-
-The ships will be laid on a 12 * 12 grid horizontally or vertically
+Setup - 
+The ships will be laid on a 10 * 10 grid horizontally or vertically
 The ships must be entirely on the board
 The ships can’t overlap.
 
-Play:
-
+Play - 
 Each player takes turns to select a square on the opponent’s grid that hasn’t been selected.
 If the square is occupied by part of a ship it counts as a hit.
 Otherwise it’s a miss.
