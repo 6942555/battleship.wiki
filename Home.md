@@ -18,7 +18,7 @@ and audio style.
 
 Image loaded, can't figure out how to link to it, for jordan
 
-[[test.jpg]]
+[[images/flow.png]]
 
 **User Interface**
 
