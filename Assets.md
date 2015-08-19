@@ -1,1 +1,0 @@
-a list of the assets we would need
