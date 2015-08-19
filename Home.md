@@ -24,6 +24,10 @@ Image loaded, can't figure out how to link to it, for jordan
 [[/images/flow.jpg]]
 [[https://github.com/6942555/battleship.wiki/images/flow.jpg]]
 ![](https://github.com/6942555/battleship.wiki/images/flow.jpg)
+[[https://github.com/6942555/battleship.wiki/images/flow.png]]
+![](https://github.com/6942555/battleship.wiki/images/flow.png)
+[[https://github.com/6942555/battleship.wiki/images/flow]]
+![](https://github.com/6942555/battleship.wiki/images/flow)
 
 **User Interface**
 
