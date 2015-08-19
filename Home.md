@@ -33,6 +33,9 @@ A list of the fastest players (by number of moves taken) and a link back to the 
 Options -
 Variable settings and options for the player to edit. Computer’s difficulty rating, volume, animation on/off
 
+Game screen -
+Displays 2 10*10 grids your opponent’s board without the ships visible and a smaller version of your board with your ships displayed. The screen will be updated to display hits with a red circle and misses as a white circle. When there is a hit an explosion sound plays, if the ship is sunk it plays the sinking sound and when there is a miss a splash sound plays. When a player loses their status is printed on screen (winner/loser).
+
 
 **Gameplay:**
 
