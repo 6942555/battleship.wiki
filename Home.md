@@ -42,7 +42,8 @@ If all of a players ship are sunk they lose.
 Backgrounds
 
 Battleships – 
-                        aircraft carrier size 5
+                        
+                         aircraft carrier size 5
 
                          Battleship size 4
 
