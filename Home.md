@@ -6,9 +6,7 @@ A very short description of the story (a few sentences), target platform, visual
 and audio style.
 
 3. Game screens and flow.
-Show the basic screens of the game and how a player can get between each. (See
-the Notes at the end of this document.) For example, show the intro/splash screen,
-main menu, options, in-game, high-score, closing credits, etc.
+Image loaded, can't figure out how to link to it, for jordan
 
 4. User Interface
 For any of the screens you have noted, describe the details. Be particular about the
