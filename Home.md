@@ -50,15 +50,15 @@ Backgrounds
 
 Battleships – 
 
- aircraft carrier size 5
+* aircraft carrier size 5
 
- Battleship size 4
+* Battleship size 4
 
- Submarine size 3
+* Submarine size 3
 
- Destroyer size 3
+* Destroyer size 3
 
- Patrol boat size 2
+* Patrol boat size 2
 
 Explosion sound
 
