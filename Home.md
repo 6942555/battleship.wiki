@@ -18,7 +18,7 @@ and audio style.
 
 Image loaded, can't figure out how to link to it, for jordan
 
-[[images/flow.png]]
+[[images/flow.png]] this seems like the one
 [[images/flow.jpg]]
 [[images/flow]]
 [[/images/flow.jpg]]
