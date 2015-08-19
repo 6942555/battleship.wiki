@@ -28,8 +28,10 @@ Number of Players -
 Option for Human vs. Human or Human vs. Computer. Also a return to menu button
 
 Leaderboard -
-A list of the fastest players (by number of moves taken)
+A list of the fastest players (by number of moves taken) and a link back to the main menu
 
+Options -
+Variable settings and options for the player to edit. Computer’s difficulty rating, volume, animation on/off
 
 
 **Gameplay:**
