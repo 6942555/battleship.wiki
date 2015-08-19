@@ -14,7 +14,6 @@ in-game interaction the player does. Note visual changes and sounds that would b
 played.
 
 5. Gameplay
-Gameplay:
 Setup:
 The ships will be laid on a 12 * 12 grid horizontally or vertically
 The ships must be entirely on the board
