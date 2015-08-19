@@ -1,1 +1,0 @@
-mechanics of the game
