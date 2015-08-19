@@ -14,9 +14,9 @@ Jordan Dungey - 6942555
 A very short description of the story (a few sentences), target platform, visual style
 and audio style.
 
-**Game screens and flow.**
+Battleship is the classic family competitive strategy game remade for the home computer. Battleship pits two admirals and their fleets against each other in a race to seek and destroy. The visual style invokes elements of the classic Hasbro Battleship, with graphics rendering the pieces reminiscent of the original plastic pieces. The audio style is restrained, with minimal background effects, using differently accented audio barks for each player.
 
-Image loaded, can't figure out how to link to it, for jordan
+**Game screens and flow.**
 
 [[images/flow.png]]
 
