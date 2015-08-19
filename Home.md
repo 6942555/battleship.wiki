@@ -17,7 +17,8 @@ Image loaded, can't figure out how to link to it, for jordan
 
 Start Screen - 
 Splash image and a click to continue prompt
-Main Menu – 
+
+Main Menu - 
 Background image with links to the About, Help, Play Game, Leaderboard and Options pages as well as an Exit button
 
 
