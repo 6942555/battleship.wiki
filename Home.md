@@ -1,6 +1,12 @@
 **Team and Title Details**
 
-Note who is in your team and the title of the game.
+Battleships
+
+Daniel Spivak - 7191553
+
+Bradley
+
+Jordan - 6942555
 
 
 **Overview of the gameplay.**
