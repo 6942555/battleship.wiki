@@ -22,7 +22,7 @@ Main Menu -
 Background image with links to the About, Help, Play Game, Leaderboard and Options pages as well as an Exit button
 
 About -
-Credits page, and background story for the game
+Credits page, and background story for the game. A link back to the main menu
 
 
 **Gameplay:**
