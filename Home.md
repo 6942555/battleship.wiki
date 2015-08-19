@@ -9,18 +9,23 @@ Game screens and flow.
 Image loaded, can't figure out how to link to it, for jordan
 
 User Interface
-For any of the screens you have noted, describe the details. Be particular about the
-in-game interaction the player does. Note visual changes and sounds that would be
-played.
+
+Start Screen
+
+Splash image and a click to continue prompt
+
+
 
 Gameplay:
 
 Setup:
+
 The ships will be laid on a 12 * 12 grid horizontally or vertically
 The ships must be entirely on the board
 The ships can’t overlap.
 
 play:
+
 Each player takes turns to select a square on the opponent’s grid that hasn’t been selected.
 If the square is occupied by part of a ship it counts as a hit.
 Otherwise it’s a miss.
