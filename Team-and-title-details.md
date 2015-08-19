@@ -1,2 +1,3 @@
 Welcome to the battleship wiki!
-jordan, brad, daniel
+
+by jordan, brad, daniel
