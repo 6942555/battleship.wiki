@@ -49,15 +49,27 @@ If all of a players ship are sunk they lose.
 Backgrounds
 
 Battleships – 
+
  aircraft carrier size 5
+
  Battleship size 4
+
  Submarine size 3
+
  Destroyer size 3
+
  Patrol boat size 2
+
 Explosion sound
+
 Splash sound
+
 Sinking sound
+
 Opening page
+
 Buttons
+
 Explosion GIFs
+
 Hit and Miss images
