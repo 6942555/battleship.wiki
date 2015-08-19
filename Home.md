@@ -24,6 +24,10 @@ Background image with links to the About, Help, Play Game, Leaderboard and Optio
 About -
 Credits page, and background story for the game. A link back to the main menu
 
+Number of Players -
+Option for Human vs. Human or Human vs. Computer. Also a return to menu button
+
+
 
 **Gameplay:**
 
@@ -45,23 +49,15 @@ If all of a players ship are sunk they lose.
 Backgrounds
 
 Battleships – 
-                        
-                         aircraft carrier size 5
-
-                         Battleship size 4
-
-                         Submarine size 3
-
-                         Destroyer size 3
-
-                         Patrol boat size 2
-
+ aircraft carrier size 5
+ Battleship size 4
+ Submarine size 3
+ Destroyer size 3
+ Patrol boat size 2
 Explosion sound
-
 Splash sound
-
 Sinking sound
-
 Opening page
-
 Buttons
+Explosion GIFs
+Hit and Miss images
