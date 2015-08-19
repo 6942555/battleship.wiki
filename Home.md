@@ -27,6 +27,9 @@ Credits page, and background story for the game. A link back to the main menu
 Number of Players -
 Option for Human vs. Human or Human vs. Computer. Also a return to menu button
 
+Leaderboard -
+A list of the fastest players (by number of moves taken)
+
 
 
 **Gameplay:**
