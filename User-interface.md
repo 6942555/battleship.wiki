@@ -1,0 +1,1 @@
+details of those screens - in-game interactions, any visual changes + sound effects that would occur
