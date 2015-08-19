@@ -21,6 +21,9 @@ Splash image and a click to continue prompt
 Main Menu - 
 Background image with links to the About, Help, Play Game, Leaderboard and Options pages as well as an Exit button
 
+About -
+Credits page, and background story for the game
+
 
 **Gameplay:**
 
