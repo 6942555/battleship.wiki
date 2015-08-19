@@ -1,5 +1,3 @@
-![](https://github.com/6942555/battleship.wiki/images/flow.jpg)
-
 1. Team and Title Details
 Note who is in your team and the title of the game.
 
