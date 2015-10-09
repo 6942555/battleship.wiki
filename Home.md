@@ -15,7 +15,7 @@ Battleship is the classic family competitive strategy game remade for the home c
 
 **Game screens and flow.**
 
-[[images/flow.png]]
+[[map.png]]
 
 **User Interface**
 
