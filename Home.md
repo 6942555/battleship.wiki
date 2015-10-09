@@ -28,23 +28,22 @@ Background image with links to the About, Help, Play Game, Leaderboard and Optio
 About -
 Credits page, and background story for the game. A link back to the main menu
 
-Number of Players -
-Option for Human vs. Human or Human vs. Computer. Also a return to menu button
 
 Leaderboard -
-A list of the fastest players (by number of moves taken) and a link back to the main menu
+A list of the highest scoring players and there scores.
 
 Options -
 Variable settings and options for the player to edit. Computer’s difficulty rating, volume, animation on/off
 
 Game screen -
-Displays 2 10*10 grids your opponent’s board without the ships visible and a smaller version of your board with your ships displayed. The screen will be updated to display hits with a red circle and misses as a white circle. When there is a hit an explosion sound plays, if the ship is sunk it plays the sinking sound and when there is a miss a splash sound plays. When a player loses their status is printed on screen (winner/loser).
+Displays 2 10*10 grids your opponent’s board without the ships visible and a smaller version of your board with your ships displayed. The screen will be updated to display hits as a red square and misses as a white square. When there is a hit an explosion sound plays, if the ship is sunk it plays the sinking sound and when there is a miss a splash sound plays. When a player loses their status is printed on screen (winner/loser).
 
 
 **Gameplay:**
 
 Setup - 
 The ships will be laid on a 10 * 10 grid horizontally or vertically
+The arrangement can be manually adjusted or randomly generated 
 The ships must be entirely on the board
 The ships can’t overlap.
 
@@ -52,6 +51,7 @@ Play -
 Each player takes turns to select a square on the opponent’s grid that hasn’t been selected.
 If the square is occupied by part of a ship it counts as a hit.
 Otherwise it’s a miss.
+Whenever a player scores a hit they get another turn.
 If every section of a ship is hit the ship is sunk
 If all of a players ship are sunk they lose.
 
